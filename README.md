@@ -17,4 +17,12 @@ shows a complete fit on a synthetic pattern.
 This repository holds the built files of the web edition only. Feedback and patterns on which it fails are
 very welcome: please open an issue.
 
+## Copyright and use
+
+Copyright © 2026 the author of T&T Le Bail Lab. All rights reserved.
+
+Anyone may use the program through the page above, free of charge, including for published work. The files
+in this repository may not be copied, modified, redistributed or hosted elsewhere without the author's written
+permission. The program is provided as it is, without warranty of any kind.
+
 Third-party components and their licences are listed in `licenses/NOTICE.txt`.
