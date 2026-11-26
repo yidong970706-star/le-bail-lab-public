@@ -1,0 +1,13 @@
+T&T Le Bail Lab 0.9.2, web edition
+
+The program is the work of its author. All rights reserved; it may be used freely through this page.
+
+It includes these components under their own licences:
+  react 19.3.1 (MIT)
+  react-dom 19.3.1 (MIT)
+  plotly.js-dist-min 4.2.0 (MIT)
+  react-plotly.js 4.1.0 (MIT)
+  Typefaces Outfit and Inter, SIL Open Font License 1.1 (texts in this folder)
+
+Atomic scattering factors: D. Waasmaier & A. Kirfel (1995), Acta Cryst. A51, 416-431.
+Space-group operations are generated from Hall symbols: S. R. Hall (1981), Acta Cryst. A37, 517-525.
